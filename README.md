@@ -22,7 +22,7 @@ API RESTful completa para gestionar tareas, desarrollada en PHP puro con arquite
 - MySQL 5.7 o superior
 - Servidor web (Apache/Nginx) o PHP built-in server
 
-### 1. Clonear el repositorio
+### 1. Clonar el repositorio
 
 ```bash
 git clone https://github.com/abril-ruiz/gestor-tareas-api.git
@@ -58,10 +58,11 @@ php -S localhost:8000
 
 ### 5. Acceder a la aplicación
 
-- _Frontend:_ http://localhost:8000/public/index.html
+- http://localhost:8000/public/index.html
 
 ## Estructura del proyecto
 
+```
 task-api-project/
 ├── api/
 │ └── tasks.php # Lógica CRUD de la API
@@ -74,6 +75,8 @@ task-api-project/
 ├── .gitignore # Archivos excluidos de Git
 ├── README.md # Documentación del proyecto
 └── sql_schema.sql # Esquema de base de datos
+
+```
 
 ## Funcionalidades
 
