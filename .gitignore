@@ -1,0 +1,37 @@
+# Archivos de configuración sensibles
+database.php
+.env
+.env.local
+
+# Dependencias
+vendor/
+node_modules/
+
+# Archivos del IDE
+.vscode/
+.vscode/*
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs y caché
+*.log
+logs/
+*.cache
+*.tmp
+/tmp/
+sess_*
+
+# Archivos de editor
+*~
+*.swp
+*.swo
+
+# Builds
+dist/
+build/
